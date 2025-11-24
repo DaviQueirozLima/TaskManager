@@ -1,0 +1,17 @@
+C:\Workspace\TaskManager\src\TaskManager.Infrastructure\bin\Release\net8.0\TaskManager.Infrastructure.deps.json
+C:\Workspace\TaskManager\src\TaskManager.Infrastructure\bin\Release\net8.0\TaskManager.Infrastructure.runtimeconfig.json
+C:\Workspace\TaskManager\src\TaskManager.Infrastructure\bin\Release\net8.0\TaskManager.Infrastructure.dll
+C:\Workspace\TaskManager\src\TaskManager.Infrastructure\bin\Release\net8.0\TaskManager.Infrastructure.pdb
+C:\Workspace\TaskManager\src\TaskManager.Infrastructure\bin\Release\net8.0\TaskManager.Domain.dll
+C:\Workspace\TaskManager\src\TaskManager.Infrastructure\bin\Release\net8.0\TaskManager.Domain.pdb
+C:\Workspace\TaskManager\src\TaskManager.Infrastructure\obj\Release\net8.0\TaskManager.Infrastructure.csproj.AssemblyReference.cache
+C:\Workspace\TaskManager\src\TaskManager.Infrastructure\obj\Release\net8.0\TaskManager.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Workspace\TaskManager\src\TaskManager.Infrastructure\obj\Release\net8.0\TaskManager.Infrastructure.AssemblyInfoInputs.cache
+C:\Workspace\TaskManager\src\TaskManager.Infrastructure\obj\Release\net8.0\TaskManager.Infrastructure.AssemblyInfo.cs
+C:\Workspace\TaskManager\src\TaskManager.Infrastructure\obj\Release\net8.0\TaskManager.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Workspace\TaskManager\src\TaskManager.Infrastructure\obj\Release\net8.0\TaskMana.DD0CDC6B.Up2Date
+C:\Workspace\TaskManager\src\TaskManager.Infrastructure\obj\Release\net8.0\TaskManager.Infrastructure.dll
+C:\Workspace\TaskManager\src\TaskManager.Infrastructure\obj\Release\net8.0\refint\TaskManager.Infrastructure.dll
+C:\Workspace\TaskManager\src\TaskManager.Infrastructure\obj\Release\net8.0\TaskManager.Infrastructure.pdb
+C:\Workspace\TaskManager\src\TaskManager.Infrastructure\obj\Release\net8.0\TaskManager.Infrastructure.genruntimeconfig.cache
+C:\Workspace\TaskManager\src\TaskManager.Infrastructure\obj\Release\net8.0\ref\TaskManager.Infrastructure.dll
