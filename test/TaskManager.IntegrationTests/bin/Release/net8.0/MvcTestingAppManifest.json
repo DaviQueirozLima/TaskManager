@@ -1,0 +1,8 @@
+{
+  "TaskManager.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Workspace\\TaskManager\\src\\TaskManager.Api",
+  "TaskManager.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Workspace\\TaskManager\\src\\TaskManager.Application",
+  "TaskManager.Communication, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Workspace\\TaskManager\\src\\TaskManager.Communication",
+  "TaskManager.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Workspace\\TaskManager\\src\\TaskManager.Domain",
+  "TaskManager.Exception, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Workspace\\TaskManager\\src\\TaskManager.Exception",
+  "TaskManager.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Workspace\\TaskManager\\src\\TaskManager.Infrastructure"
+}

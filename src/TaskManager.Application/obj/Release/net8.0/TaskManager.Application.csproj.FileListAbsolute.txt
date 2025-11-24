@@ -17,3 +17,4 @@ C:\Workspace\TaskManager\src\TaskManager.Application\obj\Release\net8.0\TaskMana
 C:\Workspace\TaskManager\src\TaskManager.Application\obj\Release\net8.0\refint\TaskManager.Application.dll
 C:\Workspace\TaskManager\src\TaskManager.Application\obj\Release\net8.0\TaskManager.Application.pdb
 C:\Workspace\TaskManager\src\TaskManager.Application\obj\Release\net8.0\ref\TaskManager.Application.dll
+C:\Workspace\TaskManager\src\TaskManager.Application\obj\Release\net8.0\TaskManager.Application.sourcelink.json
